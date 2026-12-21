@@ -9,10 +9,14 @@ slide_info: false
 neversink_slug: 'Exploring the Determinants of Music Popularity'
 ---
 
-<h1 style="font-size: 2.5rem; font-weight: bold;">高等資料探勘期末報告</h1>
-<h1 style="font-size: 4.5rem; margin-top: 10px; font-weight: bold;">Spotify Tracks Dataset</h1>
-<h2 style="font-size: 1.8rem; color: #FFE45E; margin-top: 16px;">Exploring the Determinants of Music Popularity</h2>
-
+<div style="position: relative; min-height: 100%; width: 100%; box-sizing: border-box;">
+    <h1 style="font-size: 2.5rem; font-weight: bold;">高等資料探勘期末報告</h1>
+    <h1 style="font-size: 4.5rem; margin-top: 10px; font-weight: bold;">Spotify Tracks Dataset</h1>
+    <h2 style="font-size: 1.8rem; color: #FFE45E; margin-top: 16px;">Exploring the Determinants of Music Popularity</h2>
+    <a href="https://wakatime.com/badge/user/b83b7470-303c-4fa2-a426-f25b5d64e3db/project/92f4cd0a-d568-4409-8d7d-e049dafa0afb" style="position: fixed; right: 24px; bottom: 20px; display: inline-block;">
+        <img src="https://wakatime.com/badge/user/b83b7470-303c-4fa2-a426-f25b5d64e3db/project/92f4cd0a-d568-4409-8d7d-e049dafa0afb.svg" alt="wakatime">
+    </a>
+</div>
 
 ---
 transition: slide-left
@@ -1295,3 +1299,16 @@ color: dark
         </li>
     </ul>
 </div>
+
+---
+transition: slide-left
+layout: section
+color: dark
+---
+
+<h1 style="font-size: 2.6rem; padding: 8px 0; font-weight: bold; display: flex; justify-content: space-between; align-items: baseline;">
+    <span>心得</span>
+</h1>
+<h2 style="font-size: 2rem; line-height: 1.2; margin-top: 14px;">
+    當曲風與作者等特徵彼此牽動時，即使單看曲風重疊做了處理，模型仍可能靠作者的歷史均分猜分，一旦遇到新作者便難以泛化。
+</h2>
